@@ -1,0 +1,73 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+lib64/
+sdist/
+var/
+wheels/
+*.egg-info/
+*.egg
+MANIFEST
+
+# Unit test / coverage reports
+htmlcov/
+.coverage
+.coverage.*
+.cache
+coverage.xml
+*.cover
+*.py,cover
+.pytest_cache/
+cover/
+
+# PEP 582; used by e.g. github.com/David-OConnor/pyflow
+__pypackages__/
+
+# Environments
+.env
+.env.local
+.venv
+env/
+venv/
+envs/.env.local
+
+# hypothesis
+.hypothesis
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# ruff
+.ruff_cache/
+
+.idea
+.vscode/
+env.json
+.DS_Store
+.history/
+
+.python-version
+
+# cafile
+tinkoff-bundle.crt
+
+# agent's instructions
+AGENTS.override.md
+AGENTS.local.md
+CLAUDE.local.md
+
+# TClaude
+.tclaude-scratch/
+.tclaude-docker.status
